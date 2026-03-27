@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Site | WORKS詳細 - 技術ブログ記事のマークアップ</title>
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/top.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/lower-page.css">
+    <link rel="stylesheet" href="css/works-detail.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="sidebar-nav">
+        <div class="logo">
+            <a href="index.html#key-visual">Portfolio</a>
+        </div>
+
+        <button class="hamburger" aria-controls="main-menu" aria-expanded="false">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+
+        <ul id="main-menu">
+            <li><a href="index.html#works">Works</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="work-detail-content">
+
+            <header>
+                <h1>Technical Markup</h1>
+                <p>技術ブログ記事のマークアップ（仮想）</p>
+            </header>
+
+            <div>
+                <table class="detail-table">
+                    <tr>
+                        <th>Type</th>
+                        <td>Markup / Coding</td>
+                    </tr>
+                    <tr>
+                        <th>Created Date</th>
+                        <td>2026.03</td>
+                    </tr>
+                    <tr>
+                        <th>構造設計</th>
+                        <td>1日</td>
+                    </tr>
+                    <tr>
+                        <th>実装・検証</th>
+                        <td>2日</td>
+                    </tr>
+                    <tr>
+                        <th>使用技術</th>
+                        <td>HTML5 (Semantics) / CSS / Accessibility</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="work-detail-image">
+                <img src="img/works_image6.png" alt="技術ブログマークアップ詳細イメージ">
+            </div>
+
+            <article>
+                <h2 class="section-heading">制作概要 <span class="english">Overview</span></h2>
+                <p>
+                    プログラミング手法などを解説する技術ブログの記事部分を対象に、情報の階層構造を正しく伝えるセマンティックなマークアップを実践しました。機械（検索エンジン）にも人間（ユーザー）にも優しい、情報の質を高めるコーディングを追求しました。
+                </p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">サービス設定 <span class="english">Premise</span></h2>
+                <ul>
+                    <li>複雑なコードブロックや専門用語が頻出する記事の構造化</li>
+                    <li>スクリーンリーダー等を使用するユーザーへのアクセシビリティ確保</li>
+                </ul>
+            </article>
+
+            <article>
+                <h2 class="section-heading">ターゲット <span class="english">Target</span></h2>
+                <p>正確な情報を素早く得たいエンジニア、およびアクセシビリティ支援を必要とするユーザー</p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">目的 <span class="english">Purpose</span></h2>
+                <p>正しいタグ選定によるSEO効果の向上と、デバイスや環境を問わないアクセシビリティの担保</p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">コンセプト <span class="english">Concept</span></h2>
+                <ul>
+                    <li>テーマ：**美しさは構造から宿る**</li>
+                    <li>HTML5の仕様に基づいた論理的なマークアップ</li>
+                    <li>情報過多な内容を視覚的に整理するUI設計</li>
+                </ul>
+            </article>
+
+            <article>
+                <h2 class="section-heading">サイト構成 <span class="english">Structure</span></h2>
+                <p>
+                    記事タイトル(h1)から小見出し(h2-h4)に至るまで、アウトラインを厳密に構築しました。コード解説にはcodeタグやpreタグ、補足説明にはasideタグなど、意味的に正しいタグを使い分けることで、コンテンツの文脈が機械的に解釈されやすい構成にしています。
+                </p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">デザイン <span class="english">Design</span></h2>
+                <p>
+                    情報の境界線を「枠線」に頼らず、適切な余白（マージン）の取り方だけで表現しました。不要な下線を排除することで、技術記事特有の堅苦しさを取り除き、モダンでオシャレな「読み物」としての世界観を演出しています。また、シンタックスハイライト（コードの色分け）にもこだわり、視認性と意匠性を両立させました。
+                </p>
+            </article>
+
+        </section>
+
+        <section class="overlay-contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <a href="mailto:nakamuramt0912@gmail.com" class="email-address-link">
+                    nakamuramt0912@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Portfolio Site. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

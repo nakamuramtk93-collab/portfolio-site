@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Site</title>
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/top.css">
+    <link rel="stylesheet" href="css/common.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav class="sidebar-nav">
+        <div class="logo">
+            <a href="#">Portfolio</a>
+        </div>
+
+        <button class="hamburger" aria-controls="main-menu" aria-expanded="false">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+
+        <ul id="main-menu">
+            <li><a href="#works">Works</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+
+    <main>
+        <section id="key-visual" class="key-visual">
+            <h1>Motoki Nakamura <br>
+                <span>Portfolio Site</span>
+            </h1>
+            <!-- <p>Sub Title</p> -->
+            <a href="#concept" class="scroll-down-button">
+                SCROLL
+                <span class="scroll-icon"></span>
+            </a>
+        </section>
+
+        <section id="concept" class="overlay-concept">
+            <h2>Design <br>
+                that convays <br>
+                your charms.</h2>
+            <p>あなたの魅力を届ける <br>
+                ユーザー目線のデザインを。<br>
+
+                <span>製薬会社での営業時代に培った柔軟性や多角的視点を活かし、常にユーザーの目線に立ちながらクライアントの魅力を最大限に伝えられるプログラマーを目指しています。
+                </span>
+            </p>
+        </section>
+
+        <section id="works" class="overlay-works">
+            <h2>Works <span>制作物</span></h2>
+            <div class="card-container">
+
+                <a href="works-page.html" class="card">
+                    <div class="card-inner-wrapper">
+                        <div class="card-content">
+                            <img src="img/works_image1.png" alt="Works Image" class="card-image">
+                        </div>
+                        <div class="card-comment-area">
+                            <h3>ポートフォリオサイト（仮想）</h3>
+                            <p>WEB｜クライアントワーク</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="works-lp.html" class="card">
+                    <div class="card-inner-wrapper">
+                        <div class="card-content">
+                            <img src="img/works_image2.png" alt="Works Image" class="card-image">
+                        </div>
+                        <div class="card-comment-area">
+                            <h3>ランディングページ（仮想）</h3>
+                            <p>WEB｜クライアントワーク</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="works-campaign.html" class="card">
+                    <div class="card-inner-wrapper">
+                        <div class="card-content">
+                            <img src="img/works_image3.png" alt="Works Image" class="card-image">
+                        </div>
+                        <div class="card-comment-area">
+                            <h3>キャンペーン特設サイト（仮想）</h3>
+                            <p>WEB｜クライアントワーク</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="works-responsive.html" class="card">
+                    <div class="card-inner-wrapper">
+                        <div class="card-content">
+                            <img src="img/works_image4.png" alt="Works Image" class="card-image">
+                        </div>
+                        <div class="card-comment-area">
+                            <h3>レスポンシブWebサイト改修（仮想）</h3>
+                            <p>WEB｜クライアントワーク</p>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+            <div class="more-button-area">
+                <a href="works.html" class="more-button">VIEW MORE</a>
+            </div>
+        </section>
+
+        <section id="about" class="overlay-about">
+            <h2>About <span>私について</span></h2>
+            <div class="about-container">
+                <div class="about-image-area">
+                    <img src="img/about_main.png" alt="私の写真">
+                </div>
+
+                <div class="about-text-content">
+                    <h3>中村 元気 <br><span>Nakamura Motoki</span></h3>
+                    <p class="about-flex">
+                        <small>このたびはポートフォリオサイトをご覧いただきありがとうございます。<br>鹿児島県出身で前職は製薬会社で営業をしていました。<br>企業の魅力をダイレクトに伝えられるWeb制作に関心を持ち、スクールに入学しコーディングを学びました。<br>
+                        現在Webプログラマーになるため就職活動中です。</small>
+                    </p>
+                </div>
+            </div>
+            <div class="more-button-area">
+                <a href="about.html" class="more-button">VIEW MORE</a>
+            </div>
+        </section>
+
+        <section id="contact" class="overlay-contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <a href="mailto:nakamuramt0912@gmail.com" class="email-address-link">
+                    nakamuramt0912@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Portfolio Site. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

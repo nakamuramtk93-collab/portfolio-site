@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Site | WORKS詳細 - レスポンシブWebサイト改修</title>
+    <link rel="stylesheet" href="css/ress.css">
+    <link rel="stylesheet" href="css/top.css">
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/lower-page.css">
+    <link rel="stylesheet" href="css/works-detail.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="sidebar-nav">
+        <div class="logo">
+            <a href="index.html#key-visual">Portfolio</a>
+        </div>
+
+        <button class="hamburger" aria-controls="main-menu" aria-expanded="false">
+            <span class="line"></span>
+            <span class="line"></span>
+            <span class="line"></span>
+        </button>
+
+        <ul id="main-menu">
+            <li><a href="index.html#works">Works</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section class="work-detail-content">
+
+            <header>
+                <h1>Responsive Update</h1>
+                <p>レスポンシブWebサイト改修（仮想）</p>
+            </header>
+
+            <div>
+                <table class="detail-table">
+                    <tr>
+                        <th>Type</th>
+                        <td>Update / Web</td>
+                    </tr>
+                    <tr>
+                        <th>Created Date</th>
+                        <td>2026.02</td>
+                    </tr>
+                    <tr>
+                        <th>設計・分析</th>
+                        <td>1週間</td>
+                    </tr>
+                    <tr>
+                        <th>実装・検証</th>
+                        <td>1.5週間</td>
+                    </tr>
+                    <tr>
+                        <th>使用技術</th>
+                        <td>HTML / CSS (BEM) / Media Queries</td>
+                    </tr>
+                </table>
+            </div>
+
+            <div class="work-detail-image">
+                <img src="img/works_image4.png" alt="レスポンシブ改修詳細イメージ">
+            </div>
+
+            <article>
+                <h2 class="section-heading">制作概要 <span class="english">Overview</span></h2>
+                <p>
+                    PC表示にのみ最適化されていた既存のコーポレートサイトを、スマートフォンやタブレットでも快適に閲覧・操作できるよう、フルレスポンシブ対応へと改修しました。既存のデザインの良さを活かしつつ、モバイルファーストの視点でUIを再構築しました。
+                </p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">サービス設定 <span class="english">Premise</span></h2>
+                <ul>
+                    <li>モバイル端末からのアクセス増加に伴うユーザビリティの向上</li>
+                    <li>SEO対策を考慮した、管理しやすく堅牢なコードへのリプレイス</li>
+                </ul>
+            </article>
+
+            <article>
+                <h2 class="section-heading">ターゲット <span class="english">Target</span></h2>
+                <p>移動中や隙間時間にスマートフォンで情報収集を行う、企業の既存顧客および新規取引先担当者</p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">目的 <span class="english">Purpose</span></h2>
+                <p>デバイスを問わず一貫した情報提供を行い、サイトの回遊率向上と問い合わせ数の増加を図る</p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">コンセプト <span class="english">Concept</span></h2>
+                <ul>
+                    <li>テーマ：**どこでも、変わらない快適さを**</li>
+                    <li>デバイスごとに最適化された読みやすいレイアウト</li>
+                    <li>BEMを用いたメンテナンス性の高いCSS設計</li>
+                </ul>
+            </article>
+
+            <article>
+                <h2 class="section-heading">サイト構成 <span class="english">Structure</span></h2>
+                <p>
+                    全デバイスで共通のHTMLを使用し、CSSのメディアクエリでスタイルを切り替える手法を採用しました。特にメニュー周りはスマホ時にハンバーガーメニューへ切り替わるよう設計し、限られた画面幅でも主要なコンテンツへ素早くアクセスできるよう構造化しています。
+                </p>
+            </article>
+
+            <article>
+                <h2 class="section-heading">デザイン <span class="english">Design</span></h2>
+                <p>
+                    小さな画面でも視認性が損なわれないよう、フォントサイズや行間をミリ単位で調整しました。こだわりである「枠線や下線の削除」を徹底し、セクションの区切りは背景色の微細な変化や余白のコントロールだけで表現しています。これにより、スマートで現代的なWebサイトへと生まれ変わりました。
+                </p>
+            </article>
+
+        </section>
+
+        <section class="overlay-contact">
+            <h2>Contact</h2>
+            <div class="contact-info">
+                <a href="mailto:nakamuramt0912@gmail.com" class="email-address-link">
+                    nakamuramt0912@gmail.com
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Portfolio Site. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
